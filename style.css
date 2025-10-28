@@ -1,0 +1,15 @@
+header, footer {
+  background: lightgray;
+  padding: 15px;
+  text-align: center;
+}
+
+.left-col img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.form-box input, .form-box textarea {
+  margin-bottom: 10px;
+}
